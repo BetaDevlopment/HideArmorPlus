@@ -1,0 +1,34 @@
+# HideArmor+  -  based on HideArmor by andresgm303, rebuilt with Bedrock (Geyser) support by GalaxyModz
+
+# false = every player may use /hidearmor.  true = players need the permissions from plugin.yml
+require-permissions: false
+
+# How often (in ticks, 20 = 1 second) worn armor is checked against what the player chose.
+check-interval-ticks: 10
+
+# Java: the armor model used while hidden. Must NOT exist in any resource pack, then nothing is drawn.
+hidden-model: minecraft:hidearmor_none
+
+# Bedrock: the custom_model_data string put on hidden items. Must match "value" in the Geyser mapping.
+bedrock-tag: hidearmor
+
+messages:
+  armor-hidden: '&8[&c⊘&8] &7Your armor is now &c&lHIDDEN&7.'
+  armor-visible: '&8[&a⊙&8] &7Your armor is now &a&lVISIBLE&7.'
+  slot-hidden:
+    head: '&8[&c⊘&8] &7Your helmet is now &c&lHIDDEN&7.'
+    chest: '&8[&c⊘&8] &7Your chestplate is now &c&lHIDDEN&7.'
+    legs: '&8[&c⊘&8] &7Your leggings are now &c&lHIDDEN&7.'
+    feet: '&8[&c⊘&8] &7Your boots are now &c&lHIDDEN&7.'
+    all: '&8[&c⊘&8] &7All your armor is now &c&lHIDDEN&7.'
+  slot-visible:
+    head: '&8[&a⊙&8] &7Your helmet is now &a&lVISIBLE&7.'
+    chest: '&8[&a⊙&8] &7Your chestplate is now &a&lVISIBLE&7.'
+    legs: '&8[&a⊙&8] &7Your leggings are now &a&lVISIBLE&7.'
+    feet: '&8[&a⊙&8] &7Your boots are now &a&lVISIBLE&7.'
+    all: '&8[&a⊙&8] &7All your armor is now &a&lVISIBLE&7.'
+  no-permission: '&8[&c!&8] &cYou do not have permission to do that.'
+  reload-success: '&8[&a✓&8] &aHideArmor+ reloaded.'
+  player-only: '&8[&c!&8] &cOnly players can use this.'
+  usage: '&8[&ei&8] &eUsage: &f/hidearmor &7| &f/hidearmor hide|unhide <head|chest|legs|feet|all>'
+  unknown-slot: '&8[&c!&8] &cUnknown slot: &f%slot%'

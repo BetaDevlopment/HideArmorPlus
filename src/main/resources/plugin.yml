@@ -1,0 +1,21 @@
+name: HideArmorPlus
+main: nl.galaxymodz.hidearmorplus.HideArmorPlus
+version: 1.0.0
+api-version: '1.21'
+authors: [andresgm303, GalaxyModz]
+description: Hide your armor (looks only) without taking it off - Java and Bedrock (Geyser). Based on HideArmor by andresgm303.
+website: https://modrinth.com/user/andresgm303
+softdepend: [Geyser-Spigot, floodgate]
+commands:
+  hidearmor:
+    description: Hide or show your armor, or one slot.
+    usage: /hidearmor [hide|unhide] [head|chest|legs|feet|all] | /hidearmor reload
+    aliases: [ha]
+permissions:
+  hidearmor.use: {description: Toggle all armor with /hidearmor, default: false}
+  hidearmor.slot: {description: Hide or show one slot, default: false}
+  hidearmor.reload: {description: Reload the config, default: op}
+  hidearmor.*:
+    description: Everything
+    default: op
+    children: {hidearmor.use: true, hidearmor.slot: true, hidearmor.reload: true}

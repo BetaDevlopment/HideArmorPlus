@@ -1,0 +1,550 @@
+{
+ "format_version": 2,
+ "items": {
+  "minecraft:leather_helmet": [
+   {
+    "type": "definition",
+    "model": "minecraft:leather_helmet",
+    "bedrock_identifier": "hidearmor:leather_helmet",
+    "display_name": "Leather Helmet",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_leather_helmet",
+     "protection_value": 1
+    }
+   }
+  ],
+  "minecraft:leather_chestplate": [
+   {
+    "type": "definition",
+    "model": "minecraft:leather_chestplate",
+    "bedrock_identifier": "hidearmor:leather_chestplate",
+    "display_name": "Leather Chestplate",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_leather_chestplate",
+     "protection_value": 3
+    }
+   }
+  ],
+  "minecraft:leather_leggings": [
+   {
+    "type": "definition",
+    "model": "minecraft:leather_leggings",
+    "bedrock_identifier": "hidearmor:leather_leggings",
+    "display_name": "Leather Leggings",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_leather_leggings",
+     "protection_value": 2
+    }
+   }
+  ],
+  "minecraft:leather_boots": [
+   {
+    "type": "definition",
+    "model": "minecraft:leather_boots",
+    "bedrock_identifier": "hidearmor:leather_boots",
+    "display_name": "Leather Boots",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_leather_boots",
+     "protection_value": 1
+    }
+   }
+  ],
+  "minecraft:chainmail_helmet": [
+   {
+    "type": "definition",
+    "model": "minecraft:chainmail_helmet",
+    "bedrock_identifier": "hidearmor:chainmail_helmet",
+    "display_name": "Chainmail Helmet",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_chainmail_helmet",
+     "protection_value": 2
+    }
+   }
+  ],
+  "minecraft:chainmail_chestplate": [
+   {
+    "type": "definition",
+    "model": "minecraft:chainmail_chestplate",
+    "bedrock_identifier": "hidearmor:chainmail_chestplate",
+    "display_name": "Chainmail Chestplate",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_chainmail_chestplate",
+     "protection_value": 5
+    }
+   }
+  ],
+  "minecraft:chainmail_leggings": [
+   {
+    "type": "definition",
+    "model": "minecraft:chainmail_leggings",
+    "bedrock_identifier": "hidearmor:chainmail_leggings",
+    "display_name": "Chainmail Leggings",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_chainmail_leggings",
+     "protection_value": 4
+    }
+   }
+  ],
+  "minecraft:chainmail_boots": [
+   {
+    "type": "definition",
+    "model": "minecraft:chainmail_boots",
+    "bedrock_identifier": "hidearmor:chainmail_boots",
+    "display_name": "Chainmail Boots",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_chainmail_boots",
+     "protection_value": 1
+    }
+   }
+  ],
+  "minecraft:iron_helmet": [
+   {
+    "type": "definition",
+    "model": "minecraft:iron_helmet",
+    "bedrock_identifier": "hidearmor:iron_helmet",
+    "display_name": "Iron Helmet",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_iron_helmet",
+     "protection_value": 2
+    }
+   }
+  ],
+  "minecraft:iron_chestplate": [
+   {
+    "type": "definition",
+    "model": "minecraft:iron_chestplate",
+    "bedrock_identifier": "hidearmor:iron_chestplate",
+    "display_name": "Iron Chestplate",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_iron_chestplate",
+     "protection_value": 6
+    }
+   }
+  ],
+  "minecraft:iron_leggings": [
+   {
+    "type": "definition",
+    "model": "minecraft:iron_leggings",
+    "bedrock_identifier": "hidearmor:iron_leggings",
+    "display_name": "Iron Leggings",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_iron_leggings",
+     "protection_value": 5
+    }
+   }
+  ],
+  "minecraft:iron_boots": [
+   {
+    "type": "definition",
+    "model": "minecraft:iron_boots",
+    "bedrock_identifier": "hidearmor:iron_boots",
+    "display_name": "Iron Boots",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_iron_boots",
+     "protection_value": 2
+    }
+   }
+  ],
+  "minecraft:golden_helmet": [
+   {
+    "type": "definition",
+    "model": "minecraft:golden_helmet",
+    "bedrock_identifier": "hidearmor:golden_helmet",
+    "display_name": "Golden Helmet",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_golden_helmet",
+     "protection_value": 2
+    }
+   }
+  ],
+  "minecraft:golden_chestplate": [
+   {
+    "type": "definition",
+    "model": "minecraft:golden_chestplate",
+    "bedrock_identifier": "hidearmor:golden_chestplate",
+    "display_name": "Golden Chestplate",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_golden_chestplate",
+     "protection_value": 5
+    }
+   }
+  ],
+  "minecraft:golden_leggings": [
+   {
+    "type": "definition",
+    "model": "minecraft:golden_leggings",
+    "bedrock_identifier": "hidearmor:golden_leggings",
+    "display_name": "Golden Leggings",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_golden_leggings",
+     "protection_value": 3
+    }
+   }
+  ],
+  "minecraft:golden_boots": [
+   {
+    "type": "definition",
+    "model": "minecraft:golden_boots",
+    "bedrock_identifier": "hidearmor:golden_boots",
+    "display_name": "Golden Boots",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_golden_boots",
+     "protection_value": 1
+    }
+   }
+  ],
+  "minecraft:diamond_helmet": [
+   {
+    "type": "definition",
+    "model": "minecraft:diamond_helmet",
+    "bedrock_identifier": "hidearmor:diamond_helmet",
+    "display_name": "Diamond Helmet",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_diamond_helmet",
+     "protection_value": 3
+    }
+   }
+  ],
+  "minecraft:diamond_chestplate": [
+   {
+    "type": "definition",
+    "model": "minecraft:diamond_chestplate",
+    "bedrock_identifier": "hidearmor:diamond_chestplate",
+    "display_name": "Diamond Chestplate",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_diamond_chestplate",
+     "protection_value": 8
+    }
+   }
+  ],
+  "minecraft:diamond_leggings": [
+   {
+    "type": "definition",
+    "model": "minecraft:diamond_leggings",
+    "bedrock_identifier": "hidearmor:diamond_leggings",
+    "display_name": "Diamond Leggings",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_diamond_leggings",
+     "protection_value": 6
+    }
+   }
+  ],
+  "minecraft:diamond_boots": [
+   {
+    "type": "definition",
+    "model": "minecraft:diamond_boots",
+    "bedrock_identifier": "hidearmor:diamond_boots",
+    "display_name": "Diamond Boots",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_diamond_boots",
+     "protection_value": 3
+    }
+   }
+  ],
+  "minecraft:netherite_helmet": [
+   {
+    "type": "definition",
+    "model": "minecraft:netherite_helmet",
+    "bedrock_identifier": "hidearmor:netherite_helmet",
+    "display_name": "Netherite Helmet",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_netherite_helmet",
+     "protection_value": 3
+    }
+   }
+  ],
+  "minecraft:netherite_chestplate": [
+   {
+    "type": "definition",
+    "model": "minecraft:netherite_chestplate",
+    "bedrock_identifier": "hidearmor:netherite_chestplate",
+    "display_name": "Netherite Chestplate",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_netherite_chestplate",
+     "protection_value": 8
+    }
+   }
+  ],
+  "minecraft:netherite_leggings": [
+   {
+    "type": "definition",
+    "model": "minecraft:netherite_leggings",
+    "bedrock_identifier": "hidearmor:netherite_leggings",
+    "display_name": "Netherite Leggings",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_netherite_leggings",
+     "protection_value": 6
+    }
+   }
+  ],
+  "minecraft:netherite_boots": [
+   {
+    "type": "definition",
+    "model": "minecraft:netherite_boots",
+    "bedrock_identifier": "hidearmor:netherite_boots",
+    "display_name": "Netherite Boots",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_netherite_boots",
+     "protection_value": 3
+    }
+   }
+  ],
+  "minecraft:turtle_helmet": [
+   {
+    "type": "definition",
+    "model": "minecraft:turtle_helmet",
+    "bedrock_identifier": "hidearmor:turtle_helmet",
+    "display_name": "Turtle Shell",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_turtle_helmet",
+     "protection_value": 2
+    }
+   }
+  ],
+  "minecraft:elytra": [
+   {
+    "type": "definition",
+    "model": "minecraft:elytra",
+    "bedrock_identifier": "hidearmor:elytra",
+    "display_name": "Elytra",
+    "predicate": {
+     "type": "match",
+     "property": "custom_model_data",
+     "value": "hidearmor",
+     "index": 0
+    },
+    "priority": 100,
+    "bedrock_options": {
+     "allow_offhand": false,
+     "creative_category": "equipment",
+     "icon": "hidearmor_elytra"
+    }
+   }
+  ]
+ }
+}
