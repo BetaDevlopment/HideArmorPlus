@@ -23,7 +23,7 @@ import java.util.Set;
 
 /**
  * HideArmor+ : hide your armor (looks only) without taking it off. Java and Bedrock (Geyser).
- * Original idea and plugin: HideArmor by andresgm303 (https://modrinth.com/user/andresgm303).
+ * Original idea and plugin: HideArmor by andresgm303 / RADD95 (https://modrinth.com/plugin/hide_armor, https://github.com/RADD95/HideArmor).
  * Full rebuild + Bedrock/Geyser support: GalaxyModz.
  */
 public final class HideArmorPlus extends JavaPlugin implements Listener, CommandExecutor, TabCompleter {
