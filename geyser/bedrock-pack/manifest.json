@@ -1,0 +1,29 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "HideArmor+ (Bedrock)",
+  "description": "Icons for hidden vanilla armor - HideArmor+ by GalaxyModz (original HideArmor by andresgm303)",
+  "uuid": "8e8aa2f7-264c-5abd-90bf-7c8d4e0b3fb5",
+  "version": [
+   1,
+   0,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   21,
+   0
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "ecf57ff0-ab83-51ed-9929-9bd967f61443",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ]
+}
