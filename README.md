@@ -5,7 +5,7 @@
 <h1 align="center">HideArmor+</h1>
 
 <p align="center">
-  <b>Paper 1.21.4 &nbsp;•&nbsp; Java &amp; Bedrock via Geyser &nbsp;•&nbsp; Rebuild by GalaxyModz</b>
+  <b>Paper 1.21.4 → 26.x &nbsp;•&nbsp; Java &amp; Bedrock via Geyser &nbsp;•&nbsp; Rebuild by GalaxyModz</b>
 </p>
 
 <p align="center">
@@ -13,6 +13,7 @@
   <a href="https://modrinth.com/plugin/hide_armor"><img src="https://img.shields.io/badge/Original%20plugin-Modrinth-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white" alt="Original HideArmor on Modrinth"></a>
   <a href="https://github.com/RADD95/HideArmor"><img src="https://img.shields.io/badge/Original%20source-GitHub-181717?style=for-the-badge&logo=github" alt="Original HideArmor on GitHub"></a>
   <img src="https://img.shields.io/badge/Bedrock-Geyser-blue?style=for-the-badge" alt="Bedrock via Geyser">
+  <img src="https://img.shields.io/badge/Paper-1.21.4%20%E2%86%92%2026.x-orange?style=for-the-badge" alt="Paper 1.21.4 to 26.x">
 </p>
 
 ---
@@ -91,6 +92,16 @@ Slot names also accepted: `helmet`, `hat`, `chestplate`, `elytra`, `leggings`, `
 - **Restoring:** before hiding, the item's original state is saved on the item itself. Showing it again puts exactly that back.
 - **Staying in sync:** a light loop (every 10 ticks) checks each player's 4 armor slots and hides or restores them to match their choice.
 
+## 📋 Requirements
+
+| | |
+|---|---|
+| **Server** | Paper **1.21.4 or newer** (or a Paper fork) |
+| **Tested on** | **1.21.4** and **26.1.2**. Versions in between and **26.3** should work too |
+| **Not supported** | **1.21.3 and older**: the armor look (`equippable`) and custom model data strings that this plugin uses don't exist there yet |
+| **Java** | 21 or newer |
+| **Bedrock (optional)** | Geyser with custom item mappings v2 + Floodgate |
+
 ## 📥 Download
 
 Get the files from the **[latest release](../../releases/latest)**:
@@ -167,7 +178,7 @@ messages: …                             # every message, with & colour codes
 | `images/` | Pictures for this page |
 | `.github/workflows/build.yml` | Builds the jar on every push (*Actions → Artifacts*) |
 
-**Building:** `gradle jar` → `build/libs/HideArmorPlus-1.0.0.jar`. Requires Java 21.
+**Building:** `gradle jar` → `build/libs/HideArmorPlus-1.0.0.jar`. Requires Java 21. Built against the 1.21.4 API, so one jar runs on 1.21.4 and newer.
 
 ## 🙏 Credits
 
