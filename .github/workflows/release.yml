@@ -1,0 +1,45 @@
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version (must match build.gradle.kts)'
+        required: true
+        default: '1.0.0'
+      replace:
+        description: 'Delete an existing release + tag with this version first'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.10' }
+      - run: gradle jar
+      - name: Check the version
+        run: test -f "build/libs/HideArmorPlus-${{ inputs.version }}.jar"
+      - name: Remove the old release and tag
+        if: ${{ inputs.replace }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v${{ inputs.version }}
+        run: |
+          gh release delete "$TAG" --cleanup-tag --yes || true
+          gh api -X DELETE "repos/${{ github.repository }}/git/refs/tags/$TAG" || true
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ inputs.version }}
+        run: |
+          gh release create "v$V" --target "$GITHUB_SHA" --latest \
+            --title "HideArmor+ $V" \
+            --notes-file .github/release-notes.md \
+            "build/libs/HideArmorPlus-$V.jar" \
+            geyser/hidearmorplus_vanilla.json \
+            geyser/HideArmorPlus_Bedrock.mcpack
